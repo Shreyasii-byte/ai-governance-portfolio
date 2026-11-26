@@ -8,7 +8,7 @@ My work focuses on algorithmic fairness, AI risk assessment, governance framewor
 
 ---
 
-## Research Projects
+## Research Projects:
 
 ### 01. Algorithmic Fairness in AI Recruitment
 **Focus:** Algorithmic Fairness · Bias Evaluation · Accountability
