@@ -1,6 +1,6 @@
 # Project 04: Comparative AI Policy Analysis
 
-## Overview
+## Overview:
 
 This project compares two approaches to AI governance:
 
